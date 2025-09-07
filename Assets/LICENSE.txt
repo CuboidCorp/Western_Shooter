@@ -1,0 +1,12 @@
+﻿Thanks to all the creators of the assets used in this project:
+
+Music by <a href="https://pixabay.com/users/nickpanek-38266323/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=305071">Nicholas Panek</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=305071">Pixabay</a>
+"Tumbleweed" (https://skfb.ly/6uLqK) by biggreenorange is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+"🧱Wooden Sign" (https://skfb.ly/6Vzo6) by Carlos is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+Sound Effect by <a href="https://pixabay.com/users/freesound_community-46691455/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=6889">freesound_community</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=6889">Pixabay</a>
+Sound Effect by <a href="https://pixabay.com/users/freesound_community-46691455/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=6349">freesound_community</a> from <a href="https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=6349">Pixabay</a>
+Sound Effect by <a href="https://pixabay.com/users/freesound_community-46691455/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=39870">freesound_community</a> from <a href="https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=39870">Pixabay</a>
+Unity asset store package "SkySeriesFreebe by avionx" : https://assetstore.unity.com/packages/p/skybox-series-free-103633
+Unity asset store package "Hand Painted Seamless Clay Ground Texture by Innovana games": https://assetstore.unity.com/packages/p/hand-painted-seamless-clay-ground-texture-vol-4-159519
+Unity asset store package "Western audio & music by John Leonard French" : https://assetstore.unity.com/packages/audio/sound-fx/western-audio-music-67788
+Unity asset store package "Western Pack by dqurp" : https://assetstore.unity.com/packages/p/western-pack-3116
